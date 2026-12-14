@@ -459,7 +459,7 @@ You should see: *"Hi [YourUsername]! You've successfully authenticated..."*
 1. On the new user's computer, create a key (skip this if they already have one):  
     `ssh-keygen -t ed25519`
 2. Then copy it to the PC. On Linux or Mac:  
-`ssh-copy-id newuser@192.168.0.11`
+`ssh-copy-id newuser@192.168.0.11`  
 On Windows (PowerShell):
 type `$env:USERPROFILE\.ssh\id_ed25519.pub | ssh newuser@192.168.0.11 "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"`
 4. In terminal(linux) or gitbash in windows:  
